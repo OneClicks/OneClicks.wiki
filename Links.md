@@ -1,0 +1,2 @@
+1. [Proposal](https://docs.google.com/document/d/1a-IVJx2oylzusH4id-TRPdDAPXWp3PPF1xhLv_aQXWo/edit?usp=sharing)
+2. [Notes](https://docs.google.com/document/d/11pbOAcQuOtDh84PZLnqYJUYtj4GcNCxbmO-x8A_pk2U/edit?usp=sharing)
